@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://lunagave.info/wp-content/uploads/2026/12/luna.png" alt="Luna Wave" width="520" />
+  <img src="luna-wave-1.svg" alt="Luna Wave" width="900" />
 </p>
 
 # 🌙🎵 Luna Wave
@@ -12,6 +12,24 @@ Hecho por Vega & Kiki / Guzman.
   <a href="https://lunagave.info/wp-content/uploads/2026/12/luna-wave-1.0-1-x86_64.pkg_.tar.zst"><img src="https://img.shields.io/badge/⬇️_Arch-9333ea?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch" height="52" /></a>
   <a href="https://lunagave.info/wp-content/uploads/2026/12/luna-wave_1.0_amd64.deb"><img src="https://img.shields.io/badge/⬇️_Debian-c026d3?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" height="52" /></a>
   <a href="https://lunagave.info/luna-wave/"><img src="https://img.shields.io/badge/🌐_Página-5b21b6?style=for-the-badge&logoColor=white" alt="Página" height="52" /></a>
+</p>
+
+## 📸 Fotos Luna Wave
+
+<p align="center">
+  <img src="luna-wave-1.svg" alt="Luna Wave" width="900" />
+</p>
+
+<p align="center">
+  <img src="luna-wave-2.svg" alt="Luna Wave modo Fondo" width="900" />
+</p>
+
+<p align="center">
+  <img src="luna-wave-3.svg" alt="Luna Wave modo programa" width="900" />
+</p>
+
+<p align="center">
+  <img src="https://lunagave.info/wp-content/uploads/2026/12/luna.png" alt="Luna" width="420" />
 </p>
 
 ## 💜 Descargar
